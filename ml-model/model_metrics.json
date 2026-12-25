@@ -1,0 +1,15 @@
+{
+  "algorithm": "RandomForestRegressor",
+  "total_observations": 5605,
+  "train_observations": 4465,
+  "test_observations": 1140,
+  "cutoff_date": "2026-12-07",
+  "random_forest_mae": 0.7376,
+  "random_forest_rmse": 1.0901,
+  "baseline_last_price_mae": 1.0693,
+  "baseline_last_price_rmse": 1.4981,
+  "beats_baseline_mae": true,
+  "products_count": 24,
+  "stores_count": 4,
+  "note": "Evaluated chronologically on later dates against a last-known-price baseline using sample data."
+}

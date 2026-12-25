@@ -1,0 +1,25 @@
+product_id,product_name,brand,category,variant,pack_size,mrp
+1,Toor Dal,Tata Sampann,Rice and pulses,Regular,1 kg,190.00
+2,Toor Dal,Tata Sampann,Rice and pulses,Regular,500 g,99.00
+3,Sugar,Madhur,Sugar and salt,Pure White,1 kg,55.00
+4,Basmati Rice,India Gate,Rice and pulses,Classic,1 kg,105.00
+5,Sunflower Oil,Fortune,Cooking oil,Sunlite Refined,1 litre,165.00
+6,Sona Masoori Rice,24 Mantra Organic,Rice and pulses,Aged,5 kg,440.00
+7,Moong Dal,Tata Sampann,Rice and pulses,Yellow Split,1 kg,185.00
+8,Mustard Oil,Fortune,Cooking oil,Kachi Ghani,1 litre,175.00
+9,Groundnut Oil,Saffola,Cooking oil,Cold Pressed,1 litre,240.00
+10,Iodized Salt,Tata Salt,Sugar and salt,Vacuum Evaporated,1 kg,28.00
+11,Jaggery Powder,24 Mantra Organic,Sugar and salt,Natural,500 g,85.00
+12,Toned Milk,Nandini,Milk and dairy,GoodLife UHT,1 litre,72.00
+13,Pasteurised Butter,Amul,Milk and dairy,Salted,500 g,285.00
+14,Fresh Paneer,Amul,Milk and dairy,Malai,200 g,95.00
+15,Curd,Nandini,Milk and dairy,Fresh Set,400 g,35.00
+16,Marie Gold Biscuits,Britannia,Biscuits and snacks,Original,250 g,40.00
+17,Good Day Butter Cookies,Britannia,Biscuits and snacks,Rich Butter,200 g,50.00
+18,2-Minute Noodles,Maggi,Biscuits and snacks,Masala,560 g (8-Pack),120.00
+19,Dishwash Gel,Vim,Cleaning products,Lemon,750 ml,175.00
+20,Detergent Powder,Surf Excel,Cleaning products,Easy Wash,1 kg,160.00
+21,Disinfectant Surface Cleaner,Lizol,Cleaning products,Citrus,1 litre,225.00
+22,Bathing Soap,Dove,Personal care products,Cream Beauty Bar (Pack of 4),400 g,260.00
+23,Toothpaste,Colgate,Personal care products,Strong Teeth,200 g,130.00
+24,Anti-Dandruff Shampoo,Head & Shoulders,Personal care products,Cool Menthol,340 ml,380.00

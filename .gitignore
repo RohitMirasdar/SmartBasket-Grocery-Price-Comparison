@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+frontend/dist/
+
+# Environment & Secrets (Never commit .env or DB passwords)
+.env
+backend/.env
+frontend/.env
+
+# Python Virtual Environment & Cache
+ml-model/venv/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Local SQLite database
+database/*.db
+database/*.db-*
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db

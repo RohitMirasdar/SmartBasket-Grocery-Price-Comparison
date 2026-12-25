@@ -1,0 +1,5 @@
+product_id,store_name,pincode,selling_price,mrp,stock_status,source_type,is_verified
+1,DMart,560001,158.00,190.00,Available,Verified Manual,true
+1,Blinkit,560001,168.00,190.00,Available,Verified Manual,true
+3,JioMart,560001,46.00,55.00,Available,Verified Manual,true
+14,Zepto,560001,89.00,95.00,Available,Verified Manual,true
